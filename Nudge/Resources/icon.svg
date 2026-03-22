@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <!-- Sky gradient background -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6B4BE"/>
+      <stop offset="35%" stop-color="#CCAADC"/>
+      <stop offset="100%" stop-color="#82AAF0"/>
+    </linearGradient>
+
+    <!-- Soft radial glow behind mic -->
+    <radialGradient id="glow" cx="50%" cy="45.5%" r="30%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.45"/>
+      <stop offset="40%" stop-color="white" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mic head capsule clip (for clean shape) -->
+    <filter id="glow-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30.7"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+
+  <!-- Glow -->
+  <ellipse cx="512.0" cy="465.9" rx="286.7" ry="256.0" fill="url(#glow)"/>
+
+  <!-- Microphone head (capsule = rect with full round caps) -->
+  <rect x="397.3" y="317.4"
+        width="229.4" height="297.0"
+        rx="114.7" ry="114.7"
+        fill="white"/>
+
+  <!-- Cradle arc (U-shape under mic head) -->
+  <path d="M 353.7 619.5
+           A 158.3 92.2 0 0 0 670.3 619.5"
+        fill="none" stroke="white" stroke-width="16.4" stroke-linecap="round"/>
+
+  <!-- Stand (vertical line) -->
+  <line x1="512.0" y1="711.7" x2="512.0" y2="757.8"
+        stroke="white" stroke-width="16.4" stroke-linecap="round"/>
+
+  <!-- Base (horizontal line) -->
+  <line x1="445.4" y1="757.8" x2="578.6" y2="757.8"
+        stroke="white" stroke-width="16.4" stroke-linecap="round"/>
+
+  <!-- Sound wave arcs -->
+  <path d="M 682.1 420.3 A 176.1 176.1 0 0 0 557.6 295.8" fill="none" stroke="white" stroke-opacity="0.9"
+        stroke-width="16.4" stroke-linecap="round"/>
+  <path d="M 716.7 411.1 A 212.0 212.0 0 0 0 566.9 261.2" fill="none" stroke="white" stroke-opacity="0.7"
+        stroke-width="16.4" stroke-linecap="round"/>
+</svg>
